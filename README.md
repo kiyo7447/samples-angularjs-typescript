@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このリポジトリは [samples-web-frontend](https://github.com/kiyo7447/samples-web-frontend/tree/main/angularjs-typescript) に統合しました。今後の更新は統合先で行います。
+
 # AngularJS + TypeScript のサンプル集
 
 AngularJSの機能を、1機能1ページで試したサンプル集です。一部はTypeScriptで書いています。
